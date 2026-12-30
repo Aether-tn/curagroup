@@ -1,0 +1,183 @@
+{
+    "Navigation": {
+        "services": "Services",
+        "process": "Comment ça marche",
+        "about": "Qui sommes-nous",
+        "testimonials": "Avis",
+        "faq": "FAQ",
+        "quote": "Obtenir mon devis",
+        "contact": "Contact"
+    },
+    "Hero": {
+        "badge": "Devis gratuit • Sans engagement",
+        "title": "Votre maison, toujours impeccable",
+        "description": "Jardin, piscine et nettoyage : profitez d'une maison impeccable grâce à une seule équipe de confiance.",
+        "primaryCta": "Obtenir mon devis",
+        "secondaryCta": "Nous appeler",
+        "titleStart": "Votre maison,",
+        "titleMiddle": "toujours",
+        "titleAccent": "impeccable",
+        "trust": {
+            "trained": "Équipes formées",
+            "tracking": "Suivi photo à chaque passage",
+            "response": "Réponse rapide"
+        }
+    },
+    "services": {
+        "eyebrow": "Nos services",
+        "title": "Tout l'entretien,",
+        "titleEmphasis": "une seule équipe",
+        "cta": "Demander un devis",
+        "cardCta": "Demander un devis",
+        "listLabel": "Nos trois services",
+        "garden": {
+            "category": "Jardin",
+            "title": "Espaces verts",
+            "description": "Tonte, taille, arrosage, massifs",
+            "linkLabel": "Demander un devis pour les espaces verts"
+        },
+        "pool": {
+            "category": "Piscine",
+            "title": "Piscine",
+            "description": "Bassin, filtres, pH, équipements",
+            "linkLabel": "Demander un devis pour la piscine"
+        },
+        "cleaning": {
+            "category": "Nettoyage",
+            "title": "Nettoyage",
+            "description": "Résidences, vitres, parties communes",
+            "linkLabel": "Demander un devis pour le nettoyage"
+        }
+    },
+    "process": {
+        "eyebrow": "Comment ça marche",
+        "title": "Commencez en",
+        "titleEmphasis": "3 étapes",
+        "stepNumber": "Étape {number}",
+        "describe": {
+            "title": "Décrivez votre besoin",
+            "description": "Quelques infos sur votre bien et le service souhaité."
+        },
+        "quote": {
+            "title": "Recevez votre devis",
+            "description": "Gratuit et sans engagement, avec une visite si besoin."
+        },
+        "care": {
+            "title": "On s'occupe de tout",
+            "description": "Interventions planifiées et suivi à chaque passage."
+        }
+    },
+    "about": {
+        "eyebrow": "Qui sommes-nous",
+        "title": "Une équipe tunisienne qui prend soin de vos lieux",
+        "titleEmphasis": "comme des siens",
+        "description": "CURA GROUP entretient jardins, piscines et intérieurs pour des particuliers, des résidences et des entreprises.",
+        "imageAlt": "Jardin et piscine d'une propriété entretenue par CURA GROUP",
+        "features": {
+            "trained": "Équipes formées",
+            "quality": "Qualité contrôlée",
+            "transparency": "Transparence",
+            "reactivity": "Réactivité"
+        }
+    },
+    "testimonials": {
+        "eyebrow": "Avis clients",
+        "title": "Ils nous font",
+        "titleEmphasis": "confiance",
+        "ratingLabel": "5 étoiles sur 5",
+        "paginationLabel": "Navigation des avis",
+        "goToReview": "Afficher l'avis numéro {number}",
+        "reviews": {
+            "garden": {
+                "quote": "« Texte de l'avis client : ponctualité, qualité du travail et suivi clair. »",
+                "name": "Nom du client",
+                "category": "Client · Jardin"
+            },
+            "pool": {
+                "quote": "« Texte de l'avis client : eau claire, équipe réactive. »",
+                "name": "Nom du client",
+                "category": "Client · Piscine"
+            },
+            "cleaning": {
+                "quote": "« Texte de l'avis client : propreté, discrétion. »",
+                "name": "Nom du client",
+                "category": "Client · Nettoyage"
+            }
+        }
+    },
+    "contact": {
+        "eyebrow": "Contactez-nous",
+        "title": "Votre devis",
+        "titleEmphasis": "gratuit",
+        "description": "Choisissez un service, on vous rappelle rapidement.",
+        "phone": "+216 XX XXXXXXX",
+        "location": "Tunis, Tunisie",
+        "serviceLabel": "Choisissez un service",
+        "services": {
+            "garden": "Jardin",
+            "pool": "Piscine",
+            "cleaning": "Nettoyage"
+        },
+        "nameLabel": "Votre nom",
+        "namePlaceholder": "Votre nom",
+        "phoneLabel": "Votre téléphone",
+        "phonePlaceholder": "Téléphone (+216)",
+        "cityLabel": "Votre ville ou quartier",
+        "cityPlaceholder": "Ville / quartier",
+        "cities": {
+            "Tunis": "Tunis",
+            "Ariana": "Ariana",
+            "Ben Arous": "Ben Arous",
+            "La Manouba": "La Manouba",
+            "Nabeul": "Nabeul",
+            "Sousse": "Sousse",
+            "Monastir": "Monastir",
+            "Sfax": "Sfax",
+            "Other": "Autre"
+        },
+        "submit": "Recevoir mon devis",
+        "disclaimer": "Gratuit · Sans engagement"
+    },
+    "faq": {
+        "eyebrow": "FAQ",
+        "title": "Questions",
+        "titleEmphasis": "fréquentes",
+        "description": "Une autre question ? Appelez-nous ou demandez votre devis.",
+        "contactLink": "Contactez-nous",
+        "questions": {
+            "freeQuote": {
+                "question": "Le devis est-il vraiment gratuit ?",
+                "answer": "Oui, le devis est gratuit et sans engagement."
+            },
+            "services": {
+                "question": "Quels services proposez-vous ?",
+                "answer": "Nous proposons des services d'entretien de jardins, de piscines et de nettoyage des espaces intérieurs."
+            },
+            "areas": {
+                "question": "Quelles zones couvrez-vous ?",
+                "answer": "Nous intervenons à Tunis et dans les zones couvertes par notre équipe. Contactez-nous pour vérifier la disponibilité dans votre quartier."
+            },
+            "tracking": {
+                "question": "Puis-je suivre les interventions ?",
+                "answer": "Notre équipe vous tient informé de la planification et du suivi des interventions."
+            },
+            "payment": {
+                "question": "Comment se passe le paiement ?",
+                "answer": "Les modalités de paiement sont communiquées lors de l'établissement du devis, selon le service demandé."
+            }
+        }
+    },
+    "footer": {
+        "homeLink": "Retour à l'accueil CURA",
+        "navigationLabel": "Navigation principale",
+        "links": {
+            "services": "Services",
+            "about": "Qui sommes-nous",
+            "reviews": "Avis",
+            "faq": "FAQ",
+            "contact": "Contact",
+            "clientArea": "Espace client"
+        },
+        "quoteButton": "Devis gratuit"
+    }
+}

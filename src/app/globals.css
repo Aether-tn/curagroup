@@ -1,0 +1,134 @@
+@import "tailwindcss";
+
+/* ========================================
+   CURA DESIGN SYSTEM
+======================================== */
+
+:root {
+  /* Brand */
+  --cura-brand: #12614f;
+  --cura-brand-hover: #16745d;
+  --cura-brand-active: #0d4e40;
+  --cura-brand-dark: #0b3025;
+  --cura-brand-soft: #e5f0eb;
+
+  /* Light surfaces */
+  --cura-background: #f4f3ed;
+  --cura-surface: #ffffff;
+  --cura-surface-muted: #eeeee7;
+
+  /* Text */
+  --cura-foreground: #17251f;
+  --cura-muted: #68736d;
+  --cura-on-brand: #ffffff;
+
+  /* Dark surfaces */
+  --cura-dark-foreground: #f4f3ed;
+  --cura-dark-muted: rgb(244 243 237 / 65%);
+
+  /* Borders */
+  --cura-border: #e2e5df;
+  --cura-border-subtle: rgb(255 255 255 / 15%);
+
+  /* Glass surfaces */
+  --cura-glass-background: rgb(255 255 255 / 10%);
+  --cura-glass-border: rgb(255 255 255 / 20%);
+
+  /* Typography */
+  --cura-font-body: var(--font-plus-jakarta);
+  --cura-font-display: var(--font-fraunces);
+
+  /* Layout */
+  --cura-container-max: 1440px;
+  --cura-page-gutter: 5.5%;
+
+  /* Radius */
+  --cura-radius-sm: 8px;
+  --cura-radius-md: 12px;
+  --cura-radius-card: 20px;
+  --cura-radius-button: 999px;
+
+  /* Shadows */
+  --cura-shadow-card: 0 8px 30px rgb(11 48 37 / 6%);
+  --cura-shadow-floating: 0 12px 40px rgb(0 0 0 / 12%);
+
+  /* Motion */
+  --cura-duration-fast: 180ms;
+  --cura-duration-normal: 300ms;
+  --cura-ease-standard: cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+/* ========================================
+   TAILWIND THEME TOKENS
+======================================== */
+
+@theme inline {
+  /* Brand */
+  --color-brand: var(--cura-brand);
+  --color-brand-hover: var(--cura-brand-hover);
+  --color-brand-active: var(--cura-brand-active);
+  --color-brand-dark: var(--cura-brand-dark);
+  --color-brand-soft: var(--cura-brand-soft);
+
+  /* Surfaces */
+  --color-background: var(--cura-background);
+  --color-surface: var(--cura-surface);
+  --color-surface-muted: var(--cura-surface-muted);
+
+  /* Text */
+  --color-foreground: var(--cura-foreground);
+  --color-muted: var(--cura-muted);
+  --color-on-brand: var(--cura-on-brand);
+  --color-dark-foreground: var(--cura-dark-foreground);
+  --color-dark-muted: var(--cura-dark-muted);
+
+  /* Borders */
+  --color-border: var(--cura-border);
+  --color-border-subtle: var(--cura-border-subtle);
+
+  /* Glass */
+  --color-glass: var(--cura-glass-background);
+  --color-glass-border: var(--cura-glass-border);
+
+  /* Typography */
+  --font-sans: var(--cura-font-body);
+  --font-display: var(--cura-font-display);
+
+  /* Radius */
+  --radius-sm: var(--cura-radius-sm);
+  --radius-md: var(--cura-radius-md);
+  --radius-card: var(--cura-radius-card);
+  --radius-button: var(--cura-radius-button);
+
+  /* Shadows */
+  --shadow-card: var(--cura-shadow-card);
+  --shadow-floating: var(--cura-shadow-floating);
+}
+
+/* ========================================
+   GLOBAL STYLES
+======================================== */
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  min-height: 100%;
+  font-family: var(--cura-font-body), sans-serif;
+  background-color: var(--cura-background);
+  color: var(--cura-foreground);
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+
+::selection {
+  background-color: var(--cura-brand);
+  color: var(--cura-on-brand);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+}

@@ -54,7 +54,7 @@ export function Hero() {
             {/* Background image */}
             <div className="absolute inset-0 z-0">
                 <Image
-                    src={assetPath("/hero-desktop-bg.jpg")}
+                    src={assetPath("/hero-desktop-bg.svg")}
                     alt="Villa avec piscine et jardin"
                     fill
                     priority

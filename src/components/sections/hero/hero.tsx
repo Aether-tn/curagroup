@@ -8,7 +8,6 @@ import Image from "next/image";
 import { Container } from "@/components/layout/container";
 import { ButtonLink } from "@/components/ui/button-link";
 import { assetPath } from "@/lib/asset-path";
-import { FloatingHeader } from "./floating-header";
 
 export function Hero() {
     const t = useTranslations("Hero");
@@ -54,10 +53,11 @@ export function Hero() {
             {/* Background image */}
             <div className="absolute inset-0 z-0">
                 <Image
-                    src={assetPath("/hero-desktop-bg.jpg")}
+                    src={assetPath("/hero-desktop-bg.webp")}
                     alt="Villa avec piscine et jardin"
                     fill
-                    priority
+                    preload
+                    fetchPriority="high"
                     sizes="100vw"
                     className="object-cover object-center"
                 />
@@ -89,9 +89,6 @@ export function Hero() {
                     CURA
                 </motion.div>
             </div>
-
-            {/* Header */}
-            <FloatingHeader />
 
             {/* Hero content */}
             <Container>

@@ -1,5 +1,6 @@
 import { setRequestLocale } from "next-intl/server";
 
+import { FloatingHeader } from "@/components/sections/hero/floating-header";
 import { Hero } from "@/components/sections/hero/hero";
 import { Services } from "@/components/sections/services/services";
 import { Process } from "@/components/sections/process/process";
@@ -19,6 +20,7 @@ export default async function Home({ params }: HomeProps) {
 
   return (
     <main id="top">
+      <FloatingHeader />
       <Hero />
       <Services />
       <Process />

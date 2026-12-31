@@ -14,6 +14,7 @@ import {
 import { Link } from "@/i18n/navigation";
 import { Container } from "@/components/layout/container";
 import { assetPath } from "@/lib/asset-path";
+import { cn } from "@/lib/utils";
 import { NavigationMenu } from "./navigation-menu";
 import { LanguageSwitcher } from "./language-switcher";
 import { MobileNavigation } from "./mobile-navigation";
@@ -54,10 +55,12 @@ export function FloatingHeader() {
                 duration: reduceMotion ? 0 : 0.45,
                 ease: [0.22, 1, 0.36, 1],
             }}
-            className="
-                fixed inset-x-0 top-0 z-50 pt-5
-                [@media(min-width:768px)_and_(max-height:800px)]:pt-3
-            "
+            className={cn(
+                "fixed inset-x-0 top-0 z-[100] pt-5",
+                "[@media(min-width:768px)_and_(max-height:800px)]:pt-3",
+                isCompact &&
+                    "bg-brand-dark/90 pb-4 shadow-[0_10px_30px_rgb(0_0_0_/_18%)] backdrop-blur-xl",
+            )}
             style={{ pointerEvents: isVisible ? "auto" : "none" }}
         >
             <Container>
@@ -97,7 +100,8 @@ export function FloatingHeader() {
                                     alt="CURA Group"
                                     width={160}
                                     height={60}
-                                    priority
+                                    preload
+                                    fetchPriority="high"
                                     className="
                                         h-auto w-[115px] object-contain
                                         lg:w-[135px]

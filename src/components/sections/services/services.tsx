@@ -13,19 +13,19 @@ import { assetPath } from "@/lib/asset-path";
 const services = [
     {
         id: "garden",
-        image: "/Modern%20Coastal%20Villa%20Garden.png",
+        image: "/service-garden.webp",
         alt: "Jardin paysager avec pelouse, palmiers et végétation",
         badge: "bg-brand text-white",
     },
     {
         id: "pool",
-        image: "/Tropical%20Villa%20Pool%20Retreat.png",
+        image: "/service-pool.webp",
         alt: "Piscine extérieure dans une villa contemporaine",
         badge: "bg-[#328FEA] text-white",
     },
     {
         id: "cleaning",
-        image: "/Sunlit%20Living%20Room%20Cleaning%20Scene.png",
+        image: "/service-cleaning.webp",
         alt: "Intérieur résidentiel lumineux et propre",
         badge: "bg-[#F4F3ED] text-[#37413D]",
     },
@@ -135,7 +135,7 @@ export function Services() {
                                     src={assetPath(service.image)}
                                     alt={service.alt}
                                     fill
-                                    priority={index === 0}
+                                    loading="lazy"
                                     sizes="
                                         (max-width: 639px) 86vw,
                                         (max-width: 767px) 75vw,

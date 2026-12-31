@@ -42,7 +42,6 @@ export function Footer() {
                             alt="CURA Group"
                             width={160}
                             height={60}
-                            priority
                             className="h-auto w-[135px] object-contain"
                         />
                     </a>

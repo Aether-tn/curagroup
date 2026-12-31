@@ -32,7 +32,7 @@ export function About() {
                 <div className="relative isolate min-h-[500px] overflow-hidden rounded-[24px] sm:rounded-[28px] lg:min-h-[510px] lg:rounded-[32px]">
                     {/* Background image */}
                     <Image
-                        src={assetPath("/quiSommeNous.jpg")}
+                        src={assetPath("/quiSommeNous.webp")}
                         alt={t("imageAlt")}
                         fill
                         sizes="(max-width: 768px) 100vw, 1200px"

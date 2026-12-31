@@ -59,7 +59,7 @@ export function MobileNavigation() {
             </Dialog.Trigger>
 
             <Dialog.Portal>
-                <Dialog.Overlay className="fixed inset-0 z-40 bg-black/30 lg:hidden" />
+                <Dialog.Overlay className="fixed inset-0 z-[110] bg-black/30 lg:hidden" />
 
                 <AnimatePresence>
                     {isOpen && (
@@ -72,7 +72,7 @@ export function MobileNavigation() {
                                     duration: 0.25,
                                     ease: "easeInOut",
                                 }}
-                                className="fixed inset-0 z-50 h-dvh w-screen overflow-y-auto bg-brand-dark px-6 pb-7 pt-5 outline-none lg:hidden"
+                                className="fixed inset-0 z-[120] h-dvh w-screen overflow-y-auto bg-brand-dark px-6 pb-7 pt-5 outline-none lg:hidden"
                             >
                                 <Dialog.Title className="sr-only">
                                     Navigation principale
@@ -89,7 +89,6 @@ export function MobileNavigation() {
                                         alt="CURA Group"
                                         width={135}
                                         height={51}
-                                        priority
                                         className="h-auto w-[105px] shrink-0 object-contain"
                                     />
 

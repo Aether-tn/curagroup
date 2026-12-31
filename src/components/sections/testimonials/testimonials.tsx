@@ -12,9 +12,9 @@ import { assetPath } from "@/lib/asset-path";
 const reviewKeys = ["garden", "pool", "cleaning"] as const;
 
 const reviewImages = {
-    garden: "/Modern%20Coastal%20Villa%20Garden.png",
-    pool: "/Tropical%20Villa%20Pool%20Retreat.png",
-    cleaning: "/Sunlit%20Living%20Room%20Cleaning%20Scene.png",
+    garden: "/service-garden.webp",
+    pool: "/service-pool.webp",
+    cleaning: "/service-cleaning.webp",
 };
 
 export function Testimonials() {

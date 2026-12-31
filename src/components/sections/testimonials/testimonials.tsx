@@ -7,6 +7,7 @@ import { motion, useReducedMotion } from "motion/react";
 import { useTranslations } from "next-intl";
 
 import { Container } from "@/components/layout/container";
+import { assetPath } from "@/lib/asset-path";
 
 const reviewKeys = ["garden", "pool", "cleaning"] as const;
 
@@ -95,7 +96,7 @@ export function Testimonials() {
                             <div className="mt-5 flex items-center gap-3">
                                 <div className="relative h-11 w-11 shrink-0 overflow-hidden rounded-full">
                                     <Image
-                                        src={reviewImages[key]}
+                                        src={assetPath(reviewImages[key])}
                                         alt=""
                                         fill
                                         sizes="44px"

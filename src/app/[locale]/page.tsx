@@ -1,3 +1,4 @@
+import { setRequestLocale } from "next-intl/server";
 
 import { Hero } from "@/components/sections/hero/hero";
 import { Services } from "@/components/sections/services/services";
@@ -8,9 +9,16 @@ import { Contact } from "@/components/sections/contact/contact";
 import { FAQ } from "@/components/sections/faq/faq";
 import { Footer } from "@/components/sections/footer/footer";
 
-export default function Home() {
+type HomeProps = {
+  params: Promise<{ locale: string }>;
+};
+
+export default async function Home({ params }: HomeProps) {
+  const { locale } = await params;
+  setRequestLocale(locale);
+
   return (
-    <main id="top" >
+    <main id="top">
       <Hero />
       <Services />
       <Process />
@@ -19,6 +27,6 @@ export default function Home() {
       <Contact />
       <FAQ />
       <Footer />
-    </main >
+    </main>
   );
 }

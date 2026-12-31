@@ -7,6 +7,7 @@ import Image from "next/image";
 
 import { Container } from "@/components/layout/container";
 import { ButtonLink } from "@/components/ui/button-link";
+import { assetPath } from "@/lib/asset-path";
 import { FloatingHeader } from "./floating-header";
 
 export function Hero() {
@@ -53,7 +54,7 @@ export function Hero() {
             {/* Background image */}
             <div className="absolute inset-0 z-0">
                 <Image
-                    src="/hero-desktop-bg.jpg"
+                    src={assetPath("/hero-desktop-bg.jpg")}
                     alt="Villa avec piscine et jardin"
                     fill
                     priority

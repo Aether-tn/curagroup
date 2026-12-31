@@ -6,6 +6,7 @@ import { ArrowRight } from "lucide-react";
 import { useLocale, useTranslations } from "next-intl";
 
 import { Container } from "@/components/layout/container";
+import { assetPath } from "@/lib/asset-path";
 
 const navigationKeys = [
     { key: "services", href: "#services" },
@@ -37,7 +38,7 @@ export function Footer() {
                         className="flex w-fit items-center"
                     >
                         <Image
-                            src="/cura-logo-creme.webp"
+                            src={assetPath("/cura-logo-creme.webp")}
                             alt="CURA Group"
                             width={160}
                             height={60}

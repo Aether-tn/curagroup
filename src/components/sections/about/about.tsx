@@ -7,6 +7,7 @@ import { motion, useReducedMotion } from "motion/react";
 import { useLocale, useTranslations } from "next-intl";
 
 import { Container } from "@/components/layout/container";
+import { assetPath } from "@/lib/asset-path";
 
 const featureKeys = [
     "trained",
@@ -31,7 +32,7 @@ export function About() {
                 <div className="relative isolate min-h-[500px] overflow-hidden rounded-[24px] sm:rounded-[28px] lg:min-h-[510px] lg:rounded-[32px]">
                     {/* Background image */}
                     <Image
-                        src="/quiSommeNous.jpg"
+                        src={assetPath("/quiSommeNous.jpg")}
                         alt={t("imageAlt")}
                         fill
                         sizes="(max-width: 768px) 100vw, 1200px"

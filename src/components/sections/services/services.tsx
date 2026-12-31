@@ -8,6 +8,7 @@ import { useTranslations } from "next-intl";
 
 import { Link } from "@/i18n/navigation";
 import { Container } from "@/components/layout/container";
+import { assetPath } from "@/lib/asset-path";
 
 const services = [
     {
@@ -131,7 +132,7 @@ export function Services() {
                                     }`}
                             >
                                 <Image
-                                    src={service.image}
+                                    src={assetPath(service.image)}
                                     alt={service.alt}
                                     fill
                                     priority={index === 0}

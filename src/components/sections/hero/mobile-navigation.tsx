@@ -10,6 +10,7 @@ import { ArrowRight, Phone, X } from "lucide-react";
 
 import { Link } from "@/i18n/navigation";
 import { ButtonLink } from "@/components/ui/button-link";
+import { assetPath } from "@/lib/asset-path";
 import { navigationItems } from "@/data/navigation";
 import { LanguageSwitcher } from "./language-switcher";
 
@@ -84,7 +85,7 @@ export function MobileNavigation() {
                                 {/* Logo and close button */}
                                 <div className="mb-10 flex items-center justify-between">
                                     <Image
-                                        src="/cura-logo-creme.webp"
+                                        src={assetPath("/cura-logo-creme.webp")}
                                         alt="CURA Group"
                                         width={135}
                                         height={51}

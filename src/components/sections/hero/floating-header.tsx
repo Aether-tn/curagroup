@@ -13,6 +13,7 @@ import {
 
 import { Link } from "@/i18n/navigation";
 import { Container } from "@/components/layout/container";
+import { assetPath } from "@/lib/asset-path";
 import { NavigationMenu } from "./navigation-menu";
 import { LanguageSwitcher } from "./language-switcher";
 import { MobileNavigation } from "./mobile-navigation";
@@ -92,7 +93,7 @@ export function FloatingHeader() {
                                 className="block cursor-pointer"
                             >
                                 <Image
-                                    src="/cura-logo-creme.webp"
+                                    src={assetPath("/cura-logo-creme.webp")}
                                     alt="CURA Group"
                                     width={160}
                                     height={60}

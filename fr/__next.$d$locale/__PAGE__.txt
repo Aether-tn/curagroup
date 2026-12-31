@@ -1,10 +1,10 @@
 3:"$Sreact.fragment"
-4:"/curagroup/_next/static/chunks/0f-r-rv03u_yq.js"
-5:"/curagroup/_next/static/chunks/1qb0tpzv_92qo.js"
-6:"/curagroup/_next/static/chunks/1jzxzhgsr237i.js"
-7:"/curagroup/_next/static/chunks/179n1491k8_0t.js"
-8:"/curagroup/_next/static/chunks/2ixbr101ewq9d.js"
-9:"/curagroup/_next/static/chunks/0hnbme4z5-0hr.js"
+4:"/_next/static/chunks/0f-r-rv03u_yq.js"
+5:"/_next/static/chunks/1qb0tpzv_92qo.js"
+6:"/_next/static/chunks/1jzxzhgsr237i.js"
+7:"/_next/static/chunks/179n1491k8_0t.js"
+8:"/_next/static/chunks/086ylqbq9s-63.js"
+9:"/_next/static/chunks/0hnbme4z5-0hr.js"
 a:I[69714,["$4","$5","$6","$7","$8","$9"],"Hero"]
 b:I[61474,["$4","$5","$6","$7","$8","$9"],"Services"]
 c:I[25536,["$4","$5","$6","$7","$8","$9"],"Process"]
@@ -21,9 +21,9 @@ f:I[41740,["$4","$5","$6","$7","$8","$9"],"Contact"]
 1a:I[70940,["$4"],"$19"]
 1b:I[8051,["$4"],"IconMark"]
 16:X
-2:[["children",{"s":"__PAGE__","h":128,"d":{"r":["$","$3","c",{"children":[["$","main",null,{"id":"top","children":[["$","$La",null,{}],["$","$Lb",null,{}],["$","$Lc",null,{}],["$","$Ld",null,{}],["$","$Le",null,{}],["$","$Lf",null,{}],["$","$L10",null,{}],["$","$L11",null,{}]]}],[["$","script","script-0",{"src":"/curagroup/_next/static/chunks/179n1491k8_0t.js","async":true}],["$","script","script-1",{"src":"/curagroup/_next/static/chunks/2ixbr101ewq9d.js","async":true}],["$","script","script-2",{"src":"/curagroup/_next/static/chunks/0hnbme4z5-0hr.js","async":true}]],["$","$L12",null,{"children":["$","$13",null,{"name":"Next.MetadataOutlet","children":"$@14"}]}]]}],"p":"$@15","v":null,"s":"$16"}}]]
+2:[["children",{"s":"__PAGE__","h":128,"d":{"r":["$","$3","c",{"children":[["$","main",null,{"id":"top","children":[["$","$La",null,{}],["$","$Lb",null,{}],["$","$Lc",null,{}],["$","$Ld",null,{}],["$","$Le",null,{}],["$","$Lf",null,{}],["$","$L10",null,{}],["$","$L11",null,{}]]}],[["$","script","script-0",{"src":"/_next/static/chunks/179n1491k8_0t.js","async":true}],["$","script","script-1",{"src":"/_next/static/chunks/086ylqbq9s-63.js","async":true}],["$","script","script-2",{"src":"/_next/static/chunks/0hnbme4z5-0hr.js","async":true}]],["$","$L12",null,{"children":["$","$13",null,{"name":"Next.MetadataOutlet","children":"$@14"}]}]]}],"p":"$@15","v":null,"s":"$16"}}]]
 1:[["children",{"s":{"n":"locale","t":"d","k":"fr","s":[]},"h":32,"c":"$Q2"}]]
-0:{"t":{"t":{"s":"","h":80,"c":"$Q1"},"h":{"r":["$","$3","h",{"children":[null,["$","$L18",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L1a",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$13",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"CURA Group | Votre maison, toujours impeccable"}],["$","meta","1",{"name":"description","content":"Jardin, piscine et nettoyage par une seule équipe de confiance. Demandez votre devis gratuit avec CURA Group."}],["$","link","2",{"rel":"icon","href":"/curagroup/favicon.ico?favicon.117ezoe8m31dk.ico","sizes":"48x48","type":"image/x-icon"}],["$","$L1b","3",{}]]}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":"$@1c","v":null,"s":"$16"}},"u":"$@1d","b":"Uop8JBu9gLUJO1S1hPfJ2"}
+0:{"t":{"t":{"s":"","h":80,"c":"$Q1"},"h":{"r":["$","$3","h",{"children":[null,["$","$L18",null,{"children":[["$","meta","0",{"charSet":"utf-8"}],["$","meta","1",{"name":"viewport","content":"width=device-width, initial-scale=1"}]]}],["$","$L1a",null,{"children":[["$","div",null,{"hidden":true,"children":["$","$13",null,{"name":"Next.Metadata","children":[["$","title","0",{"children":"CURA Group | Votre maison, toujours impeccable"}],["$","meta","1",{"name":"description","content":"Jardin, piscine et nettoyage par une seule équipe de confiance. Demandez votre devis gratuit avec CURA Group."}],["$","link","2",{"rel":"icon","href":"/favicon.ico?favicon.117ezoe8m31dk.ico","sizes":"48x48","type":"image/x-icon"}],["$","$L1b","3",{}]]}]}],null]}],["$","meta",null,{"name":"next-size-adjust","content":""}]]}],"p":"$@1c","v":null,"s":"$16"}},"u":"$@1d","b":"-9c-kvpvECoNKuBPgXeda"}
 14:null
 1d:true
 16:300

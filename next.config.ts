@@ -3,9 +3,6 @@ import createNextIntlPlugin from "next-intl/plugin";
 
 const withNextIntl = createNextIntlPlugin("./src/i18n/request.ts");
 
-const isGithubPages = process.env.GITHUB_PAGES === "1";
-const githubPagesBasePath = "/curagroup";
-
 const nextConfig: NextConfig = {
   experimental: {
     agentFeedback: true,
@@ -16,17 +13,6 @@ const nextConfig: NextConfig = {
   images: {
     unoptimized: true,
   },
-
-  env: {
-    NEXT_PUBLIC_BASE_PATH: isGithubPages ? githubPagesBasePath : "",
-  },
-
-  ...(isGithubPages
-    ? {
-        basePath: githubPagesBasePath,
-        assetPrefix: githubPagesBasePath,
-      }
-    : {}),
 
   turbopack: {
     rules: {
